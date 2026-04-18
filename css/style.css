@@ -1,0 +1,414 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Work Sans", sans-serif;
+    margin: 0px;
+
+}
+
+.parent {
+    background-color: #eee;
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+
+
+}
+
+.logo {
+    width: 50px;
+    height: 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+
+}
+
+.links ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 20px;
+
+}
+
+.links ul a {
+    text-decoration: none;
+
+        text-decoration: none;
+    color: #314a5a;
+    transition: 0.3s;
+    font-weight: 600px;
+
+}
+
+.landing {
+    background-image: url(../images/landing.jpg);
+    /* border-radius: 15px; */
+    background-size: cover;
+    height: calc(100vh - 52px);
+    text-align: center;
+    padding-top: 190px;
+}
+
+.intext h1 {
+    margin: 0px;
+    font-size: 90px;
+    color: #10cab7;
+}
+
+.intext p {
+    font-weight: 400;
+    word-spacing: 5px;
+}
+
+.fet {
+    padding: 50px;
+}
+
+.contcard {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 50px;
+    padding-right: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 115px;
+    align-items: center;
+    text-align: center;
+}
+
+i {
+    color: #10cab7;
+}
+
+.serv {
+    padding: 50px;
+}
+
+.tith {
+    text-align: center;
+}
+
+.serv .tith h3 {
+
+    color: #ebeced;
+    font-size: 100px;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+}
+
+.serv .tith p {
+    margin: -30px 0 0;
+    font-size: 20px;
+    color: #797979;
+}
+
+
+
+.servcard {
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px;
+    justify-content: center;
+    gap: 45px;
+}
+
+.conserv1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.conserv2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.conserv3 {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.image-column {
+    width: 250px;
+    margin: 20px auto;
+    position: relative;
+}
+
+.image-column img {
+    max-width: 100%;
+    position: relative;
+    z-index: 2;
+
+}
+
+.geo {
+    background-color: #314a5a;
+    height: 120%;
+    width: 100px;
+    z-index: 1;
+    position: absolute;
+    top: -10%;
+    right: -20%;
+
+}
+
+.profi {
+
+    /* background-color: #f6f6f6; */
+    background-color: #f6f6f6;
+
+
+}
+
+.pro {
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px;
+    justify-content: center;
+
+    text-align: center;
+    flex-direction: column;
+}
+
+.protext h3 {
+    color: #ebeced;
+    font-size: 100px;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+}
+
+.protext p {
+    margin: -30px 0 0;
+    font-size: 20px;
+    color: #797979;
+}
+
+.profi img {
+    width: 100%;
+}
+
+.promcard {
+    display: flex;
+    gap: 20px;
+    padding: 100px;
+
+}
+
+.procard1,
+.procard2,
+.procard3 {
+    background-color: #ffffff;
+    border-radius: 15px;
+}
+
+.about {
+    padding: 100px 0;
+}
+
+.abouth {
+    text-align: center;
+}
+
+.abouth h3 {
+    color: #ebeced;
+    font-size: 100px;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+}
+
+.abouth p {
+    margin: -30px 0 0;
+    font-size: 20px;
+    color: #797979;
+}
+
+.aboutc {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 100px;
+}
+
+.image-wrapper {
+    position: relative;
+    width: 250px;
+    height: 375px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    position: relative;
+    z-index: 3;
+}
+
+.rect-back {
+    position: absolute;
+    background-color: #ebeced;
+    width: 100px;
+    height: 120%;
+    top: -40px;
+    left: -20px;
+    z-index: 1;
+}
+
+.rect-front {
+    position: absolute;
+    background-color: #10cab7;
+    width: 60px;
+    height: 300px;
+    top: -20px;
+    right: -100px;
+    z-index: 2;
+}
+
+.abouttext {
+    flex-basis: calc(100% - 400px);
+}
+
+.abouttext p:first-of-type {
+    line-height: 2;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.abouttext hr {
+    width: 50%;
+    border: none;
+    border-top: 2px solid #10cab7;
+    /* margin-bottom: 40px; */
+    display: inline-block;
+}
+
+.abouttext p:last-of-type {
+    line-height: 2;
+    color: #777;
+}
+
+.contact {
+ padding-top: 60px;
+    background-color: #f6f6f6;
+}
+.tith h3 {
+    color: #ebeced;
+    font-size: 100px;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+}
+.tith p{
+        margin: -30px 0 0;
+    font-size: 20px;
+    color: #797979;
+}
+.contact .info {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
+}
+
+.contact .info .label {
+    font-size: 35px;
+    font-weight: 800;
+    color: #10cab7;
+    letter-spacing: -2px;
+    /* margin-bottom: 15px; */
+}
+.contact .info .label{color: #2c4755;}
+.contact .info .link {
+    display: block;
+    font-size: 35px;
+    font-weight: 800;
+    color: #10cab7;
+    text-decoration: none;
+}
+
+.contact .info .social {
+    display: flex;
+    justify-content: center;
+    /* margin-top: 20px; */
+    font-size: 16px;
+}
+
+.contact .info .social i {
+    margin-left: 10px;
+    color: #2c4755;
+}
+.footer {
+  background-color: #2c4755;
+  color: white;
+  padding: 30px 10px;
+  text-align: center;
+  font-size: 18px;
+}
+.footer span {
+  font-weight: bold;
+  color: #10cab7;}
+
+@media (max-width: 991px) {
+    .aboutc {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .abouttext {
+        margin-top: 100px;
+    }
+
+    .rect-front {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+    }
+}
+
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.links ul a:hover {
+    color: #10cab7;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #10cab7;}
+    .procard1, .procard2, .procard3 {
+    overflow: hidden; 
+}
+
+.procard1 img, .procard2 img, .procard3 img {
+    transition: 0.5s;
+}
+
+.procard1:hover img, .procard2:hover img, .procard3:hover img {
+    transform: scale(1.1) rotate(2deg); 
